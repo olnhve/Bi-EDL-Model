@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# large files: weights are distributed via GitHub Releases, pretrained files from their original sources
+weights/
+pretrain_model/
+*.ckpt
+*.pt
+# outputs
+runs/
+outputs/
+wandb/
