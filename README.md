@@ -114,6 +114,3 @@ micro-batch 32 × gradient accumulation 2(실효 batch 64), 20 epoch, early stop
   누적 방식이 batch 64와 완전히 같지는 않다.
 - 간단한 실행 확인: `BIEDL_SMOKE=2 BIEDL_OUT=/tmp/smoke python train.py --data_path ...`는 train / val을 2 batch씩만 돈다.
 
-## 출처
-
-백본 코드는 CARZero를 바탕으로 한다. TODO: 링크와 라이선스 추가.
